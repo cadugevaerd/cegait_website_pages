@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exclusão de Dados | CEGA I.T.</title>
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;color:#18324a;background:#f7f8fa;line-height:1.6}
+    main{max-width:880px;margin:0 auto;padding:48px 20px 72px;background:#fff}
+    h1,h2{color:#0a3c64;line-height:1.15} h1{font-size:40px}
+    a{color:#0a3c64} .meta{color:#667085}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Instruções para Exclusão de Dados</h1>
+  <p class="meta">Última atualização: 17 de maio de 2026</p>
+  <p>A CEGA I.T. respeita os direitos dos titulares de dados pessoais e permite que usuários solicitem a exclusão de dados pessoais tratados em seus canais, serviços, integrações e automações, incluindo interações relacionadas a Instagram, Meta, WhatsApp e demais canais digitais conectados.</p>
+  <h2>Como solicitar a exclusão</h2>
+  <p>Para solicitar a exclusão de dados pessoais, envie um e-mail para <a href="mailto:carlos.araujo@cegait.com.br">carlos.araujo@cegait.com.br</a> com o assunto <strong>Exclusão de dados - Instagram/WhatsApp</strong>.</p>
+  <p>No corpo do e-mail, informe, quando aplicável: nome completo, e-mail de contato, @ do Instagram, número de WhatsApp, canal pelo qual interagiu com a CEGA I.T. ou com serviço operado pela CEGA I.T. e descrição da solicitação.</p>
+  <h2>Prazo de resposta</h2>
+  <p>A CEGA I.T. responderá às solicitações de exclusão em até <strong>15 dias úteis</strong>, contados do recebimento das informações necessárias para análise e localização dos dados.</p>
+  <h2>Limitações</h2>
+  <p>A exclusão poderá não ser imediata ou integral quando a manutenção dos dados for necessária para cumprimento de obrigação legal ou regulatória, execução de contrato, exercício regular de direitos, prevenção a fraudes ou incidentes de segurança, preservação de registros necessários ou cumprimento de instruções de cliente/controlador quando a CEGA I.T. atuar como operadora.</p>
+  <h2>Contato</h2>
+  <p><strong>CEGA I.T.</strong><br>C.E.G.A IT SOLUCOES TELECOMUNICACOES LTDA<br>CNPJ: 33.333.256/0001-70<br>E-mail: <a href="mailto:carlos.araujo@cegait.com.br">carlos.araujo@cegait.com.br</a></p>
+</main>
+</body>
+</html>

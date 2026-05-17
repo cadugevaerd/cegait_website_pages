@@ -1,0 +1,46 @@
+# CEGA Agentics
+
+> Consultoria brasileira de IA aplicada à operação. Projetamos agentes, automações, chatbots, RAG e integrações com IA que tiram da equipe o trabalho repetitivo e devolvem horas, previsibilidade e margem para o negócio. Continuidade da CEGA I.T. (consultoria de infraestrutura desde 2017), agora com foco em IA aplicada.
+
+A CEGA Agentics é uma consultoria especializada em soluções de Inteligência Artificial aplicada para PMEs e empresas de médio porte no Brasil. Atendemos tomadores de decisão que querem operar com mais inteligência e menos atrito, com entregas pragmáticas — provas rápidas em semanas, escala em meses.
+
+Diferenciais centrais:
+- **Engenharia de Modelo**: todo agente que desenvolvemos passa por seleção de modelo (GPT, Claude, Gemini, Llama, modelos abertos e especializados) — testamos em cada etapa do pipeline para escolher a melhor combinação de qualidade × latência × custo. Roteamento multimodal: tarefas simples vão para modelos pequenos, decisões críticas para frontier. Sem vendor lock-in.
+- **Observabilidade de custo** por chamada/cliente/fluxo, com fallback automático se o modelo primário degradar.
+- **Continuidade**: serviços legados de T.I. (infraestrutura, suporte, cloud) continuam disponíveis como camada secundária.
+
+## Serviços de IA
+
+- [Agentes & workflows autônomos](https://www.cegait.com.br/#/servicos): agentes que executam processos ponta-a-ponta — conciliação, triagem, roteamento, follow-up. Co-pilotos para times de operação, finanças, jurídico e atendimento.
+- [Chatbots e atendentes virtuais inteligentes](https://www.cegait.com.br/#/servicos): atendimento que resolve, integrado ao seu CRM/ERP, com handoff humano quando necessário. Multicanal (site, WhatsApp, Telegram).
+- [Integração de IA a sistemas existentes](https://www.cegait.com.br/#/servicos): conectores para ERP (SAP, TOTVS, Sankhya), CRM (Salesforce, HubSpot, Pipedrive), planilhas e bancos legados.
+- [RAG e Chat com Base de Documentos](https://www.cegait.com.br/#/servicos): respostas com citação, busca semântica em manuais, contratos, normas e bases internas. Controle de acesso e versionamento.
+- [Análise de dados e insights com IA](https://www.cegait.com.br/#/servicos): dashboards conversacionais, detecção de anomalias, previsão de demanda e segmentação automática.
+- [Automação de documentos (OCR, extração, classificação)](https://www.cegait.com.br/#/servicos): extração estruturada de notas fiscais, contratos, formulários e documentos digitalizados.
+- [AIOps em ambientes de Desenvolvimento](https://www.cegait.com.br/#/servicos): análise de logs e traces, detecção de anomalias em CI/CD, correlação de alertas, remediação por agente.
+- [Consultoria e diagnóstico de oportunidades de IA](https://www.cegait.com.br/#/servicos): mapeamento de processos, priorização por ROI, roadmap de adoção.
+
+## Serviços legados de T.I. (continuam disponíveis)
+
+- [Infraestrutura de redes, servidores e suporte](https://www.cegait.com.br/#/servicos): herança da CEGA I.T. — gestão de redes corporativas, servidores, suporte técnico e migração de infraestrutura para cloud.
+
+## Cases e provas
+
+- [Cases com métricas](https://www.cegait.com.br/#/cases): estudos curtos com resultados reais — horas economizadas, redução de custo, processos automatizados, redução de fila.
+- [Calculadora de ROI](https://www.cegait.com.br/#/servicos): ferramenta interativa que estima economia anual de horas e custo a partir do volume mensal e tempo médio do processo.
+
+## Sobre
+
+- [Sobre a CEGA Agentics](https://www.cegait.com.br/#/sobre): história, visão, missão e valores. Continuidade da CEGA I.T., não pivotagem.
+
+## Contato
+
+- **WhatsApp**: [+55 (21) 96935-8719](https://wa.me/5521969358719)
+- **E-mail**: [contato@cegait.com.br](mailto:contato@cegait.com.br)
+- [Página de contato](https://www.cegait.com.br/#/contato): canais e formulário com pré-preenchimento para WhatsApp.
+
+## Optional
+
+- [Site oficial — Home](https://www.cegait.com.br/): hero animado, métricas de impacto, demo de chat RAG, marquee de integrações.
+- CNPJ: 33.333.256-0001/70
+- Localização: Brasil — atendimento remoto e presencial em Rio de Janeiro/RJ
